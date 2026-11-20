@@ -4,6 +4,8 @@ A front-end prototype that reimagines the student and lecturer intranet at the I
 
 Built for our university Agile Team Project module (5COSC021C).
 
+**Live demo:** https://vidulhimalya-git.github.io/ModernizeIntranetDesign/
+
 > **Student concept, not the official IIT intranet.** The sign-in screen is a mock: it accepts any non-empty input, stores nothing and sends nothing anywhere. All names, notices and dates are sample data.
 
 ![Student dashboard](docs/dashboard.jpg)

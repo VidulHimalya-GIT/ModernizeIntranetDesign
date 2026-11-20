@@ -344,3 +344,14 @@ main { min-width: 0; padding: 44px clamp(24px, 4vw, 64px) 64px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Shown on every screen of the public demo so it can't be mistaken for the real IIT login. */
+.concept-banner {
+  margin: 0;
+  padding: 8px 16px;
+  background: var(--charcoal);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
