@@ -36,7 +36,7 @@ const icons: Record<IconName, ReactNode> = {
   ),
 }
 
-function Icon({ name, size = 20 }: { name: IconName size?: number }) {
+function Icon({ name, size = 20 }: { name: IconName; size?: number }) {
   return (
     <svg
       aria-hidden="true"
@@ -1045,7 +1045,7 @@ function LoginPage({ onLogin }: { onLogin: (portal: Portal) => void }) {
   return (
     <main className="login-page">
       <section className="login-intro">
-        <img src="/iit-logo.png" alt="Informatics Institute of Technology" />
+        <img src={`${import.meta.env.BASE_URL}iit-logo.png`} alt="Informatics Institute of Technology" />
         <div>
           <p className="eyebrow light">IIT INTRANET · 2026/27</p>
           <h1>One place for your IIT day.</h1>
@@ -1191,7 +1191,7 @@ export default function App() {
     <div className="app-shell">
       <header className="topbar">
         <div className="brand">
-          <img src="/iit-logo.png" alt="Informatics Institute of Technology" />
+          <img src={`${import.meta.env.BASE_URL}iit-logo.png`} alt="Informatics Institute of Technology" />
         </div>
 
         <div className="search-wrap">
